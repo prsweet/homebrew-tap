@@ -1,15 +1,15 @@
 class Zch < Formula
-  desc "Codeforces and competitive programming TUI for the Zed editor: import problems from Competitive Companion, run tests with diffs, and submit from the terminal"
+  desc "Competitive programming TUI for Zed: Codeforces tests and submission"
   homepage "https://github.com/prsweet/zch"
-  version "3.0.0"
+  version "3.1.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/prsweet/zch/releases/download/v3.0.0/zch-aarch64-apple-darwin.tar.xz"
-      sha256 "07544eedc61ec75e734893bbeef7967a44607f491f730699ca35197b4dbf249c"
+      url "https://github.com/prsweet/zch/releases/download/v3.1.0/zch-aarch64-apple-darwin.tar.xz"
+      sha256 "493e67535613fe811d6dbd3ec973b19733e22fe975ccf9fa319fa47ea5550bb5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/prsweet/zch/releases/download/v3.0.0/zch-x86_64-apple-darwin.tar.xz"
-      sha256 "64010acd66270d88db16f35e2107ea4ba8ac4d78d07629f360e13081baf58139"
+      url "https://github.com/prsweet/zch/releases/download/v3.1.0/zch-x86_64-apple-darwin.tar.xz"
+      sha256 "8c50b13c90ff237a3b63259e02fb75a1906d800e27ab1b9a51d9b31a5e107d8e"
     end
   end
   license "MIT"
